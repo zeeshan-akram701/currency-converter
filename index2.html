@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Currency Converter</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Currency Converter </h1>
+        <form action="" class="form">
+        <div class="amount">
+            <label for="amount">Enter Amount:</label>
+            <input type="text" value="100">
+        </div>
+
+            <div class="dropdown">
+                <div class="from">
+                    <p>From</p>
+                    <div class="select_option">
+                       <img src="https://flagsapi.com/US/flat/64.png">
+                        <select name="from" id="">
+                            <option value="PKR">US</option>
+                            <option value="PKR">INR</option>
+                            <option value="PKR">AUS</option>
+                            <option value="PKR">PKR</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="to">
+                    <p>To</p>
+                    <div class="select_option">
+                       <img src="https://flagsapi.com/PK/flat/64.png">
+                        <select name="from" id="">
+                            <option value="PKR" selected>PKR</option>
+                            <option value="PKR">INR</option>
+                            <option value="PKR">AUS</option>
+                            <option value="PKR">US</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+            <div class="msg">1 US = 284.56</div>
+            <button class="button" >Convert Currency</button>
+        </form>
+    </div>
+
+     <script src="codes.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
